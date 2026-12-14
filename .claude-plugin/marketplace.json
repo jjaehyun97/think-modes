@@ -1,0 +1,14 @@
+{
+  "name": "think-modes",
+  "owner": { "name": "jjaehyun97" },
+  "metadata": { "description": "사고 모드 스킬 모음" },
+  "plugins": [
+    {
+      "name": "think",
+      "source": "./",
+      "description": "사고 모드 12종과 독립 검증 서브에이전트 2종",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

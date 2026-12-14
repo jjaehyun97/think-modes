@@ -1,0 +1,9 @@
+{
+  "name": "think",
+  "version": "1.0.0",
+  "description": "사고 모드 12종 — 비평, 의사결정, 전략, 역설계, 학습, 습관 시스템, 지식 추출을 위한 한국어 스킬과 독립 검증 서브에이전트",
+  "author": { "name": "jjaehyun97" },
+  "repository": "https://github.com/jjaehyun97/think-modes",
+  "license": "MIT",
+  "keywords": ["thinking", "decision", "strategy", "korean", "skills"]
+}
